@@ -28,6 +28,9 @@
   non-overlapping with the field numbers used by `SignedServerToAgent`,
   so the two messages cannot be accidentally misinterpreted for one
   another by a decoder.
+* Message Attestation algorithms: recommend ECDSA P-384 with SHA-384 and
+  ML-DSA-87 (pure ML-DSA, context string `opamp-message-attestation-v1`);
+  ECDSA P-256, RSA, and Ed25519 remain optional for compatibility.
 
 ## v0.20.0
 
